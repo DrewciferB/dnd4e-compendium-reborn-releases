@@ -17,7 +17,7 @@ Portable Compendium as an Electron app.
 
 ## Installation
 
-Check the latest [releases](https://github.com/DrewciferB/dnd4e-compendium-reborn-releases/releases/tag/current) page and download the appropriate setup file for your operating system.
+Check the [releases](https://github.com/DrewciferB/dnd4e-compendium-reborn-releases/releases) page (newest at the top) and download the appropriate setup file for your operating system.
 
 ## Usage
 
